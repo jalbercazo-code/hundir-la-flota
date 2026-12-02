@@ -16,4 +16,8 @@ public class Util {
     public static final int LONG_MIN_BARCO = 2;
     public static final int VIDAS_BARCO = 2;
 
+
+
+
+
 }
